@@ -13,6 +13,9 @@
   * [[Common Issues]]
   * [[FAQ]]
 
+* Misc
+  * [[Publications]]
+
 * Tips
   * [[DRBD Device Monitoring]]
   * [[Performance Tuning]]
