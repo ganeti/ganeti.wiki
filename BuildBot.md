@@ -1,5 +1,3 @@
-# BuildBot
-
 We run a continuous build of the Ganeti unittests and vcluster qa using
 [buildbot](http://trac.buildbot.net/). The official
 [Ganeti buildbot](http://buildbot.ganeti.org) is running on
