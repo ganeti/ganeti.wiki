@@ -1,5 +1,3 @@
-[TOC]
-
 # Google Summer of Code 2016
 
 Here are our project ideas for Google Summer of Code 2016
