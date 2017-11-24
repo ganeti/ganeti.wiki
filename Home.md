@@ -8,6 +8,7 @@ Welcome to the Ganeti wiki!
   * [[Ganeti in Vagrant]]
   * [[Ganeti in VirtualBox]]
   * [[BuildBot]]
+  * [[Ganeti QA]]
 
 # FAQ and Troubleshooting
   * [[Common Issues]]
