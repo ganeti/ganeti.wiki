@@ -11,6 +11,7 @@
 
 * FAQ and Troubleshooting
   * [[Common Issues]]
+  * [[Editing the Configuration]]
   * [[FAQ]]
 
 * Misc
