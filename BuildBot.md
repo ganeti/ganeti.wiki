@@ -56,7 +56,7 @@ Currently we have the following QA machines defined:
 
   * fedora 64bit (the driving buildslave is also running fedora 64bit)
 
-See also the [detailed description on how to setup a vcluster](Vcluster.md).
+See also the [[detailed description on how to setup a vcluster|Vcluster]].
 
 # KVM cluster QA
 
@@ -143,4 +143,4 @@ buildslave stop|start
 # Source code
 
 The source code is stored in Git under git.ganeti.org, in the
-[buildbot repository](http://git.ganeti.org/buildbot.git/).
+[buildbot repository](https://github.com/ganeti/ganeti-buildbot).
