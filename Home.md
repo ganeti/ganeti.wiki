@@ -9,6 +9,7 @@ Welcome to the Ganeti wiki!
   * [[Ganeti in VirtualBox]]
   * [[BuildBot]]
   * [[Ganeti QA]]
+  * [[Vcluster]]
 
 # Security
   * [[Ganeti and SSL]]
