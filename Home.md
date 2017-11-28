@@ -10,6 +10,10 @@ Welcome to the Ganeti wiki!
   * [[BuildBot]]
   * [[Ganeti QA]]
 
+# Security
+  * [[Ganeti and SSL]]
+  * [[Security Advisories]]
+
 # FAQ and Troubleshooting
   * [[Common Issues]]
   * [[Editing the Configuration]]
