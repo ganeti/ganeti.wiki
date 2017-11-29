@@ -5,6 +5,7 @@
   * [[OS Definitions]]
 
 * Development
+  * [[Developer guidelines for contributing to Ganeti]]
   * [[Ganeti in Vagrant]]
   * [[Ganeti in VirtualBox]]
   * [[BuildBot]]
