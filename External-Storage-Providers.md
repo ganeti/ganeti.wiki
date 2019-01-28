@@ -68,3 +68,9 @@ Provider's link: https://github.com/ffzg/ganeti-extstorage-zfs
 
 This provider allows Ganeti to use clustered LVM or LVM volumes on shared storage.
 Provider's link: http://www.goodbytez.de/ganeti/README
+
+## LVM Thin-provisioning
+Allow the use of LVM2 thin-provisioning for very efficient storage / snapshots.
+(Does not have the 6x write penalty plain LVM2 has on snapshots)
+
+https://github.com/zehome/ganeti-storage-lvmthin
