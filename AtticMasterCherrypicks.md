@@ -197,12 +197,12 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |fa36daf4d|Remove -X from hspace man page|already present?!|
 |0a51da78b|Remove obvious debug message|**todo**|
 |fa6fd0f25|For snap, also honor the default IP family|**todo**|
-|3595ea1bc|Update NEWS file for 2.17|**todo**|
+|3595ea1bc|Update NEWS file for 2.17|skip no-need|
 |644bc5bb5|Fix NEWS for 2.17|skip no-need|
 |fc6b2ca7b|Fix NEWS for 2.17|skip no-need|
 |bae7a3ac9|Add doc/design-2.17.rst to the Makefile|skip no-need|
-|de228caba|Update documentation versions for stable-2.17|**todo**|
-|92368cd8d|Update implemented designs for stable-2.17|**todo**|
+|de228caba|Update documentation versions for stable-2.17|skip no-need|
+|92368cd8d|Update implemented designs for stable-2.17|skip no-need|
 |8d36a1391|Only run maintd tests, if needed disk template available|**todo**|
 |09bd5abbb|Add RESTful access to individual OS parameters in Metad|**todo**|
 |6d397dca4|Add QA tests for the maintainance daemon|**todo**|
@@ -225,9 +225,9 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |6305f9b6b|Add design document for global hooks|**todo**|
 |7cd29e7c3|Add cluster configuration for 2.18 to Makefile.am|**todo**|
 |b869939a2|Prepare master branch for 2.18 devel cycle|**todo**|
-|3708af8a4|Fix Ganeti 2.17 sample configuration|**todo**|
+|3708af8a4|Fix Ganeti 2.17 sample configuration|skip no-need|
 |e4447297b|Properly downgrade kvm-inst-rss config|**todo**|
-|775408a3e|Update Ganeti 2.17 sample configuration|**todo**|
+|775408a3e|Update Ganeti 2.17 sample configuration|skip no-need|
 |fc0b2f805|Register the KVM RSS collector|**todo**|
 |195406ac5|Add data collector for kvm instances RSS|**todo**|
 |1ca1eae7c|Declare name for KVM instance RSS collector|**todo**|
@@ -387,6 +387,6 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |b2398985a|Add a new deamon for maintenance|**todo**|
 |89a072b66|Abstract out a method to plainly return JSON|**todo**|
 |a93d53ac4|Move generic HTTP utility function so a separate module|**todo**|
-|661af3286|Prepare master for the 2.17 development cycle|**todo**|
+|661af3286|Prepare master for the 2.17 development cycle|skip no-need|
 
 And that's all.
