@@ -121,7 +121,7 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |f06d9eaa1|Remove trailing space, fixing autogen.sh warning|**todo**|
 |3eae7f340|backend: Use uuid and not idx for bdev symlinks|**todo**|
 |0c77b5cf7|build_chroot: allow newer packages to be pulled in|**todo**|
-|0d960e734|Remove unnecessary KVM related warnings|**todo**|
+|0d960e734|Remove unnecessary KVM related warnings|done stable-2.16|
 |97cc74f34|Rearrange line-break to satisfy lint|**todo**|
 |d109b3c2f|Unit test for backend.RenewCrypto|**todo**|
 |f33bb17ea|SSH testutils: GetKeyOfNode|**todo**|
@@ -149,11 +149,11 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |42ef13f39|Add design document for PAM RAPI support|**todo**|
 |f391ab1ff|Update build_chroot to only easy_install psutil if necessary|**todo**|
 |982e171c6|Inform users of timed out cancelations|**todo**|
-|a4220a69c|Fix helper function name and documentation|**todo**|
+|a4220a69c|Fix helper function name and documentation|done stable-2.16|
 |5029b47b3|Clean up after failed node-add-pre hooks|**todo**|
 |3394a8c00|Light-weight SSH key removal|**todo**|
 |d9ee31db4|Introduce HooksAbortCallBack|**todo**|
-|8e6b749a8|Add useful hints to hooks documentation|**todo**|
+|8e6b749a8|Add useful hints to hooks documentation|done stable-2.16|
 |6aa951581|Fix happy version dependency for haskell-src-ext in precise|**todo**|
 |ef1443103|Introduce backoff to RetryByNumberOfTimes|**todo**|
 |8bc5b4e5e|Unit tests for RetryByNumberOfTimes|**todo**|
