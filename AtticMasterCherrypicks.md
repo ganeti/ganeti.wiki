@@ -20,7 +20,7 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |Commit|Subject|Status|
 |---|---|---|
 |ca13c06f4|Fix a typo in doc/install.rst|done stable-2.16|
-|a50e5bb77|Add SkipTest in hv_kvm psutil-specific test cases|todo|
+|a50e5bb77|Add SkipTest in hv_kvm psutil-specific test cases|**todo**|
 |8e10e52f4|A few wording fixes to the 'ifdown' design (#1280)|done master|
 |43ba922d7|Typos in gnt-instance man page (#1279)|done stable-2.16|
 |89d31d203|Fix #1260 ganeti-cleaner accepts REMOVE_AFTER as env var (#1267)|todo|
