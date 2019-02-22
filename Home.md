@@ -11,6 +11,7 @@ Welcome to the Ganeti wiki!
   * [[BuildBot]]
   * [[Ganeti QA]]
   * [[Vcluster]]
+  * [[AtticMasterCherrypicks]]
 
 # Security
   * [[Ganeti and SSL]]
