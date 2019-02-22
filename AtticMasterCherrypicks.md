@@ -31,7 +31,7 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |5fbc45c6e|Disable CPU pinning on migration with cpu_mask=all (#1261)|**todo**|
 |e31b88fbd|Allow IPv6 for vnc_bind_address (#1257)|done stable-2.16|
 |c138dbe4c|kvm: Make use of the -D option (#45)|**todo**|
-|1e510ccd0|Force cache=none for KVM when aio=native (#43)|**todo**|
+|1e510ccd0|Force cache=none for KVM when aio=native (#43)|done stable-2.16|
 |c405e4087|Expose allow-failover option to RAPI client|**todo**|
 |2cb216028|Implement predictive queue cluster parameter|**todo**|
 |ba7013826|Fix incorrect 'any' function call|**todo**|
