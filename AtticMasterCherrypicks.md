@@ -9,7 +9,7 @@ echo '|Commit|Subject|Status|'
 echo '|---|---|---|'
 git log --left-right --left-only \
   --cherry-pick --no-merges \
-  --format='format:|%h|%s|todo|' \
+  --format='format:|%h|%s|**todo**|' \
   origin/attic/master...v2.16.0
 ```
 ## How to
@@ -23,370 +23,370 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |a50e5bb77|Add SkipTest in hv_kvm psutil-specific test cases|**todo**|
 |8e10e52f4|A few wording fixes to the 'ifdown' design (#1280)|done master|
 |43ba922d7|Typos in gnt-instance man page (#1279)|done stable-2.16|
-|89d31d203|Fix #1260 ganeti-cleaner accepts REMOVE_AFTER as env var (#1267)|todo|
-|98f4b99dd|Fix --verify-ssh-clutter - fixes #1255 (#1264)|todo|
-|1aecc0c27|Move postcopy migration logic to cmdlib (#1263)|todo|
-|ea0ef6bd5|netutils: use correct syntax of iproute2 when getting ip address (#26)|todo|
-|041ed56d9|Implement basic automatic KVM postcopy migration (#1262)|todo|
-|5fbc45c6e|Disable CPU pinning on migration with cpu_mask=all (#1261)|todo|
+|89d31d203|Fix #1260 ganeti-cleaner accepts REMOVE_AFTER as env var (#1267)|**todo**|
+|98f4b99dd|Fix --verify-ssh-clutter - fixes #1255 (#1264)|**todo**|
+|1aecc0c27|Move postcopy migration logic to cmdlib (#1263)|**todo**|
+|ea0ef6bd5|netutils: use correct syntax of iproute2 when getting ip address (#26)|**todo**|
+|041ed56d9|Implement basic automatic KVM postcopy migration (#1262)|**todo**|
+|5fbc45c6e|Disable CPU pinning on migration with cpu_mask=all (#1261)|**todo**|
 |e31b88fbd|Allow IPv6 for vnc_bind_address (#1257)|done stable-2.16|
-|c138dbe4c|kvm: Make use of the -D option (#45)|todo|
-|1e510ccd0|Force cache=none for KVM when aio=native (#43)|todo|
-|c405e4087|Expose allow-failover option to RAPI client|todo|
-|2cb216028|Implement predictive queue cluster parameter|todo|
-|ba7013826|Fix incorrect 'any' function call|todo|
-|2d4bf3302|FIX: Add missing LockDecls files to Makefile.am|todo|
-|77807d831|Quell remaining pylint 1.6.4 warnings after merge|todo|
-|e763a23a3|Improve the test data generation algorithms|todo|
-|abf7bf041|Implement starvation-prevention mechanism in queue|todo|
-|bc009d446|Add OS params removal in gnt-instance reinstall|todo|
-|63e38dacd|Support clear OS params in gnt-instance reinstall|todo|
-|3f9cfa10f|Test new options of gnt-instance modify in RAPI|todo|
-|f3c8bd01d|Add cmdlib tests for removing instance OS params|todo|
-|0c62224e2|Support OS params removal in gnt-instance modify|todo|
-|c8537a03b|Add clear OS params options in gnt-instance modify|todo|
-|8ff1ce9c4|First implementation of the predictive scheduler|todo|
-|53e869fe1|Fix RAPI auth bug introduced by f3b51166|todo|
-|3be44bf2a|Add design document for a predictive queue system|todo|
-|f52c6e130|1143: Add gnt-cluster modify --modify-ssh-setup option|todo|
-|d493d2b70|Fix hlint warnings introduced by 02914f7d|todo|
-|aa50df98a|New configuration option for the rbd user-id|todo|
-|f80d6ed11|Fix hlint warnings|todo|
-|dadafed67|Remove .buildbot/ & tmp files committed by accident|todo|
-|5320bb91c|Fix "make dist" by fixing a typo|todo|
-|3f6718b66|Test avoid-long-solutions, long-solution-threshold|todo|
-|6fb0f1c69|Add long-time solutions filtering|todo|
-|3ae9ab651|Add extraction network bandwidth data from tags|todo|
-|02914f7da|Add bandwidth tags extraction and parsing|todo|
-|abe6a51c7|Add bandwidth tags and bandwidth map to Node|todo|
-|069ceec29|Add long-solution-threshold, avoid-long-solutions|todo|
-|23c3d1da7|Proposal of a new data collector and cmdline opts|todo|
-|3a366d647|Introduce a non-strict flag for group verify disk|todo|
-|6ff042cd2|Reformat command arglists to make pep8 happy|todo|
-|fd55874e6|Improve missing job error handling in maintd|todo|
-|765063882|Prevent the watcher from submitting too many jobs|todo|
-|b7a0ddeb8|Update documentation for rbd:user-id|todo|
-|c77ec08ae|Update build_chroot GHC packages|todo|
-|e1db65e44|Fix hscan failing loading network field|todo|
-|4c59c4e02|Add missing PSQueue 1.1 to jessie-ghc78 chroot|todo|
-|beff5977e|Prevent watcher from holding lock on verify group|todo|
-|1361479bd|Fix running unittests without python-psutil|todo|
-|d63e53f09|Fix remaining pylint/check-local issues|todo|
-|a32eb3cd0|Ignore another bug in System.Time.diffClockTimes|todo|
-|c920d2e7a|Replace getNode with getNodeByUuid in certain cases|todo|
-|bd6c08d1c|Rework getInstDisks/getInstDisksFromObj|todo|
-|3615c42d9|Split getNode into *ByUuid and *ByPartialName|todo|
-|10fb150b4|Split getInstance into *ByUuid and *ByPartialName|todo|
-|4eae9ade7|Switch TagSet from type synonym to a newtype|todo|
-|3647e0d1e|Slightly improve the JSScheduler/prop_jobFiltering test|todo|
-|246188827|Fixup cabal dependencies relations|todo|
-|0f6723c21|Fix KVM pinning tests to not depend on the local machine|todo|
-|dd6cb985e|Don't use inexistent mock.assert_called_once()|todo|
-|db90ac691|Add profiling for precise, trusty, xenial, jessie|todo|
-|3aa4ee4a1|Build jessie-ghc710 cabal pkgs with profiling|todo|
-|8b2ec2f46|CPU pinning for KVM hypervisors|todo|
-|b49705d73|Extract networks filed in Luxi and Rapi backend|todo|
-|83bb0f380|Add missing utf8-strings for jessie-ghc78|todo|
-|af9223808|Make jessie-ghc78 use same cabal version as Debian pkgs|todo|
-|58019c727|Add xenial configuration to build_chroot|todo|
-|379416255|diagnose status collector: take name from confd|todo|
-|b6765d225|Add a confd client function for name of diagnose collector|todo|
-|48b782079|Fix RAPI basic authentication|todo|
-|eacfdba57|iallocator: only adjust memory usage for up instances|todo|
-|5c8afc41e|Bump version suffix for 2.17.0 beta1|todo|
-|06606287e|Update NEWS file for 2.17.0 beta1 release|todo|
-|c2005147d|Pin jessie-ghc78 QuickCheck to 2.7.6|todo|
-|62d86f41d|Update precise and trusty cabal dependencies|todo|
-|8d899383c|Update precise cabal dependencies|todo|
-|47783dd8e|Fix ghc 7.10 compilation error|todo|
-|49527c341|Update jessie-ghc78 cabal dependencies|todo|
-|6b31b4182|Update squeeze cabal dependencies|todo|
-|677a10a45|Update wheezy cabal dependencies|todo|
-|0091ac9ce|Install ca-certificates for jessie chroot builds|todo|
-|a463b0dda|Remove unused cabal-file-th from squeeze & jessie|todo|
-|3fa5d1844|Add APT_CACHE to specify package mirror for chroot build|todo|
-|cefe38226|Depend Arbitrary (Map k a) instance on QuickCheck version|todo|
-|141a83612|Update design doc of node security|todo|
-|ca32b72e4|Handle the new version format of DRBD 8.4.7-1|todo|
-|0ad529167|Fix window size in CPU collector|todo|
-|1076be170|Parse /proc/stat data as Integer|todo|
-|f3a361a8b|Add a parser definition to parse Integer|todo|
-|5f20c70c1|Drop from the correct side|todo|
-|4c69ddad4|Add note on how to run a single unit test method|todo|
-|81f24187a|Make ./autogen.sh; ./configure; make check work|todo|
-|49d36d16a|Update major/minor in cabal template|todo|
-|b34b5c279|Fix typo|todo|
-|1f8483b5d|Fix typo|todo|
-|7b6a259ea|Fix make commit-check when shelltest is missing|todo|
-|f06d9eaa1|Remove trailing space, fixing autogen.sh warning|todo|
-|3eae7f340|backend: Use uuid and not idx for bdev symlinks|todo|
-|0c77b5cf7|build_chroot: allow newer packages to be pulled in|todo|
-|0d960e734|Remove unnecessary KVM related warnings|todo|
-|97cc74f34|Rearrange line-break to satisfy lint|todo|
-|d109b3c2f|Unit test for backend.RenewCrypto|todo|
-|f33bb17ea|SSH testutils: GetKeyOfNode|todo|
-|9738a3f5f|Make backend.RenewCrypto more testable|todo|
-|08626d35c|SSH testutils: add key generation|todo|
-|3ea908718|Remove _ReplaceMasterKeyOnMaster|todo|
-|b0c796f44|SSH utility functions for key manipulation|todo|
-|846733f7f|RenewCrypto: do not consult public key file|todo|
-|2aa02fa5b|SSH testutils: function to return all node UUIDs|todo|
-|c12137414|Fix TestDetermineKeyBits|todo|
-|643c66be3|Increase supported range for zlib|todo|
-|10622da91|Provide alternative to decompressWithErrors in zlib 6.0|todo|
-|4c3c2ca2a|Increase version range of some Haskell dependencies|todo|
-|dad3eeb44|Add ExtStorage providers to basic RAPI response|todo|
-|96d863dcd|Add storage ids to basic RAPI GetInstance response|todo|
-|1e630655b|Remove gnt-cluster verify --dry-run flag|todo|
-|ee7e33583|Remove superfuous warnings about storage types|todo|
-|f9a442684|Fix memory/perf bug in gnt-cluster verify|todo|
-|c179f30fe|Add ``user`` predicate to Ganeti query language|todo|
-|2dc927332|Add an authenticated user name to an opcode's reason trail|todo|
-|349264c07|Add a new --pam-authentication option to RAPI daemon|todo|
-|bc3d82e5c|Implement a module performing PAM authentication|todo|
-|f3b51166d|Incapsulate RAPI authentication into a separate module|todo|
-|4ffff5cbf|Move RAPI users config parsing to a separate file|todo|
-|42ef13f39|Add design document for PAM RAPI support|todo|
-|f391ab1ff|Update build_chroot to only easy_install psutil if necessary|todo|
-|982e171c6|Inform users of timed out cancelations|todo|
-|a4220a69c|Fix helper function name and documentation|todo|
-|5029b47b3|Clean up after failed node-add-pre hooks|todo|
-|3394a8c00|Light-weight SSH key removal|todo|
-|d9ee31db4|Introduce HooksAbortCallBack|todo|
-|8e6b749a8|Add useful hints to hooks documentation|todo|
-|6aa951581|Fix happy version dependency for haskell-src-ext in precise|todo|
-|ef1443103|Introduce backoff to RetryByNumberOfTimes|todo|
-|8bc5b4e5e|Unit tests for RetryByNumberOfTimes|todo|
-|fc202fd36|Add build_chroot configuration for Ubuntu Trusty|todo|
-|4002e893e|Disable file-logging for tools on ext. nodes|todo|
-|bad294bd6|Update documentation of gnt-node {add,remove,modify}|todo|
-|19bd15670|Propagate --debug/verbose in gnt-node add/remove/modify|todo|
-|a856040ab|Catch IOError of SSH files when removing node|todo|
-|88ac338d8|Fix renew-crypto on one-node-cluster|todo|
-|d641d6db0|Update documentation of renew-crypto|todo|
-|7f0664f7f|Increase loglevel of renew-crypto after upgrades|todo|
-|08de2cd8d|Expose verbose/debug option to renew-crypto|todo|
-|5c370ec18|ssh_update: log data that is received|todo|
-|b57367747|Make all tools log with their name|todo|
-|e7d8701b8|Propagate verbose/debug option to ssh_update calls|todo|
-|af6009637|Make SetupToolsLogging use tools logfile|todo|
-|6ccf05c15|Increase minimal sizes of test online nodes|todo|
-|274ac10bf|Document failure reason in addSec_idempotent test|todo|
-|cdc923afa|Fix node root path in global hooks QA tests|todo|
-|3e6e3a078|Add unit tests for global hooks|todo|
-|8c4cbebba|Add QA tests for global hooks|todo|
-|4443febb5|Update design document for global hooks|todo|
-|d8584e948|Execute global POST hooks for disappeared job processes|todo|
-|b5ab92b94|Implement python process executing global POST hooks|todo|
-|b25a99fb8|Implement forkPostHooksProcess function|todo|
-|8fe4254b9|Divide forkJobProcess into several functions|todo|
-|21deeac5b|Make SafeLoadJobFromDisk a @staticmethod|todo|
-|b8d632744|Execute POST-phase global hooks in case of failure|todo|
-|9bfd035e9|Run global hooks in case of succesful opcode execution|todo|
-|34bf3db37|Add global hooks support to the HooksMaster|todo|
-|519d461c2|Always pass node uuids but not node names to hooksmaster|todo|
-|206e0bd96|QA: Add a comment explaining the need for a run check|todo|
-|4f876ae20|QA: Check if the instance is running after starting it|todo|
-|283392f5c|Improve sum statistics|todo|
-|af40fc626|Change standard deviation by balanced summing|todo|
-|0b8bda4bd|Add a balanced version of sum|todo|
-|1c0827dfb|Add a utility function to divide lists|todo|
-|1e9f49ba5|Make hspace support --state-of-record|todo|
-|b2f6c65a7|Honor the --state-of-record option in the luxi backend|todo|
-|3aa5c99bd|Add a new option --state-of-record|todo|
-|fa36daf4d|Remove -X from hspace man page|todo|
-|0a51da78b|Remove obvious debug message|todo|
-|fa6fd0f25|For snap, also honor the default IP family|todo|
-|3595ea1bc|Update NEWS file for 2.17|todo|
-|644bc5bb5|Fix NEWS for 2.17|todo|
-|fc6b2ca7b|Fix NEWS for 2.17|todo|
-|bae7a3ac9|Add doc/design-2.17.rst to the Makefile|todo|
-|de228caba|Update documentation versions for stable-2.17|todo|
-|92368cd8d|Update implemented designs for stable-2.17|todo|
-|8d36a1391|Only run maintd tests, if needed disk template available|todo|
-|09bd5abbb|Add RESTful access to individual OS parameters in Metad|todo|
-|6d397dca4|Add QA tests for the maintainance daemon|todo|
-|98fefd28f|Rewrite UploadData to honour both filename and mode|todo|
-|6e13b9b4c|Increase the weight of the memory balance|todo|
-|70c7d175a|Add a test for --mem-weight|todo|
-|95b575329|Make hbal support --mem-weight|todo|
-|6a2ae6ced|In MaintD take memory load into account|todo|
-|3e87d60e9|Export useInstanceRSSData|todo|
-|6cfe1ef09|Add an option to scale memory weight|todo|
-|e6d920e0f|Support scaling of the memory weight|todo|
-|4e60f7d68|Add a test for memory-based balancing|todo|
-|1e1690a96|Make hbal support --mond-kvm-rss|todo|
-|fc7460f48|Also support the kvm RSS collector at MonD backend|todo|
-|2781e4cdf|Add an new option --mond-kvm-rss|todo|
-|58d6ce364|Add tests for handling of dynamic utilisation|todo|
-|435caba4e|Make hbal support --idle-default|todo|
-|d28b2dfaa|Make Extloader honor optIdleDefault|todo|
-|9ecbdfd18|Add a new option for assuming idleness|todo|
-|6305f9b6b|Add design document for global hooks|todo|
-|7cd29e7c3|Add cluster configuration for 2.18 to Makefile.am|todo|
-|b869939a2|Prepare master branch for 2.18 devel cycle|todo|
-|3708af8a4|Fix Ganeti 2.17 sample configuration|todo|
-|e4447297b|Properly downgrade kvm-inst-rss config|todo|
-|775408a3e|Update Ganeti 2.17 sample configuration|todo|
-|fc0b2f805|Register the KVM RSS collector|todo|
-|195406ac5|Add data collector for kvm instances RSS|todo|
-|1ca1eae7c|Declare name for KVM instance RSS collector|todo|
-|043ff29f2|Add a utility function for the path to kvm's pid files|todo|
-|7e8d1590d|Add a test for redundancy level|todo|
-|1a3e7f346|Make hcheck report the redunancy level|todo|
-|997ecc188|Add a function estimating the redundancy of a group|todo|
-|25616ce26|Add a function to iterate Maybe-valued functions|todo|
-|3504c3f73|Add a design document describing N+M redundancy|todo|
-|553363a33|Fix inconsistency in python and haskell objects|todo|
-|c0a2c62b9|Add notSerializeDefault default field option|todo|
-|f23390ac9|Add a design document for MacVTap support|todo|
-|23e662d92|Update NEWS related to memory over-commitment|todo|
-|ebabb9274|Add htools tests for memory over-commitment|todo|
-|88efaf450|Account hv_state param in Rapi htools backend|todo|
-|6c1d5aae8|Account hv_state param in IAllocator htools backend|todo|
-|df5b1bd17|Allow memory over-commitment in cluster verify|todo|
-|6b34025f9|Add GetFilledHvStateParams to python config module|todo|
-|bdb508523|Update man pages related to memory over-commitment|todo|
-|f97134147|Account hv_state param in Luxi HTools backend|todo|
-|d2bfc5060|Implement hv_state parameter in haskell query|todo|
-|e78fb0d63|Implement hv and disk state parameters in objects|todo|
-|b27def79b|Update cfgupgrade test|todo|
-|86c36e795|Update pMem to deal correctly with memory over-commitment|todo|
-|a0c3a6e6a|Allow htools moves that leads to memory over-commitment|todo|
-|adedc6f89|Update cfgupgrade with memory-ratio ipolicy|todo|
-|b3f9958ab|Add new memory-ratio ipolicy|todo|
-|f03a7b23a|Eliminate literal constants mentioned twice for policies|todo|
-|735ca2724|Update design document for memory over-commitment|todo|
-|8f3d07002|Test if the ganeti daemons are running after adding nodes|todo|
-|4f3b03037|Also ship the hmac key with the inital data|todo|
-|cd58e9eb5|Add a function to extract the hmac key|todo|
-|c99ad7bd9|Add a constant for a new node-setup paramter|todo|
-|7aeb0c00d|Use monotoneFind to improve speed of doShrink|todo|
-|d20da0115|Add efficient find for monotone predicates|todo|
-|5534c90af|Do not search shrinking most pressing resource twice|todo|
-|ac245f22d|Introduce new failure mode: instance too small|todo|
-|7064c6147|Implement submitting live-repair jobs in maintd|todo|
-|7868ab150|Add a utility function to get command of an incident|todo|
-|5be6c0841|Add case for maintd in daemon_usergroup|todo|
-|fb1eeebd9|Create module Ganeti.Prelude and use it|todo|
-|d9766be99|Add a Functor instance of ResultT|todo|
-|80045dfcf|Reintroduce FromString, and replace Error with it|todo|
-|d61e580f5|Explicitly define NFData instance for ResultStatus|todo|
-|c631c89a5|Use explicit forall quantification for types|todo|
-|175723449|Add signatures for some ambiguous types|todo|
-|e230a3360|Remove trailing spaces in field names|todo|
-|1f6838fe4|Append a string when using newName on keywords|todo|
-|503470f25|Hide isSubsequenceOf when importing from Data.List|todo|
-|3aaf10bfa|Define MonadPlus instance definitions using Alternative|todo|
-|6c7eac026|Allow higher versions of json and lens|todo|
-|8f7bd300e|Add suffixes dyn_hi and dyn_o to cleanup list|todo|
-|8d75918fe|Add a design for memory over-commitment|todo|
-|bfa9d9929|Move maintd tag prefixes to constants|todo|
-|1dc999b94|After waiting for jobs, check for errors|todo|
-|dbd85e7e1|Implement marking incidents as failed|todo|
-|c8f597efd|Make doc string precise about file-like objects needed|todo|
-|e399d2066|Add a chroot for ghc 7.10|todo|
-|8b6e48a71|Implement clean up of incidents|todo|
-|78fdcb01b|Add subcommand repair-command to gnt-node|todo|
-|b9a33d1b5|Add LURepairCommand|todo|
-|33f86cc74|Add RPC repair_command|todo|
-|ccec9e53f|Add OpCode OpRepairCommand|todo|
-|bfa2c5f93|Fix typo|todo|
-|dacab25bb|Add debug script for SSL certificates|todo|
-|7199054ff|Improve computeOptimalCV function|todo|
-|dff9bc068|Clean up unneeded re-exports|todo|
-|f3e15844b|Generalize computeOptimalCV function using TH|todo|
-|b0c8a1a7a|Reduce MetricsComponents.hs size|todo|
-|9d55b356d|Handle pending repair tasks in maintd|todo|
-|3c06bac26|Add a utility function to force Failover|todo|
-|53f56c954|Anticipate Down from Data.Ord|todo|
-|34edaa8f5|Generate lenses for Incident|todo|
-|a8ccaaddc|Add maxBy|todo|
-|f3bb5bc4f|Fix typo in RepairAction JSON serialization|todo|
-|6618e6321|Add a command to unconditionally forget repair events|todo|
-|7744794f7|Collect diagnose data from MonDs|todo|
-|19544ac90|Expose the current list of incidents|todo|
-|a9df7aed7|Also keep the list of incidents in memory|todo|
-|759d3b59b|Extend MaintenanceData by incidents|todo|
-|9b91593f7|Also for incidents, call their UUID "uuid"|todo|
-|bb3c15627|Add reporting for the diagnose data collector|todo|
-|82fbce02b|Update Upgrade/Downgrade flows for diagnose dc config fields|todo|
-|f60a0afd3|Add constants for the new diagnose data collector|todo|
-|af862190c|Set node-diagnose conf field when option is passed|todo|
-|962a26862|Add conf set/get methods for node-diagnose binary|todo|
-|8219f7cb4|Use cluster config to store node-diagnose binary|todo|
-|4160dde4a|Use gnt-cluster modify to set node-diagnose binary|todo|
-|1a691f4cf|Add an OpCode field for the node-diagnose binary|todo|
-|8ce83429e|Add CLI option to specify node-diagnose binary|todo|
-|14ac7fed2|Cluster metrics refactoring|todo|
-|8d3cd266d|Use zlib with version 0.5.4.2 in precise chroot|todo|
-|2d84743ba|Register correct jobs for harep task in maintd|todo|
-|1551297c1|Make the watcher also ensure maintd on the master node|todo|
-|b730c2080|Relax test to only test for specified properties|todo|
-|88713d8ed|tieredAlloc: Shrink for effect|todo|
-|9f1ced3a7|tieredAlloc: in case of FailN1, shrink memory|todo|
-|7f5ecb3f9|Instead of sorting and reversing, sort by inverse order|todo|
-|475cb6822|Fix Arbitrary MaintenanceData|todo|
-|40a2b0d91|Use modifyWithLens_ to simplify modifications|todo|
-|79510fb4b|Add version of atomicModifyWithLens discarding the result|todo|
-|bcc5103c0|Expose the list of recently evacuated instances|todo|
-|b36f92c91|Keep track of Xen instances moved out of offline nodes|todo|
-|abc14c0f8|Also keep the list of recently evacuated instance in memory|todo|
-|d8c00f757|Extend maintenance configuration by evacuated instances|todo|
-|5973a09cc|Make the Xen CPU collector keep old data longer|todo|
-|04c82b979|Speed up balancing by accepting pre-migration loads|todo|
-|0e5a9c1f3|Factor out the common code for simple changes|todo|
-|8f63dc65e|Document the --auto-balance-{cluster, threshold} options|todo|
-|cf07f718b|Add auto-balancing to the maintenance daemon|todo|
-|5fe55a5a3|Make tryBalance honor algAllowedNodes|todo|
-|7da3616d6|Extend AlgorithmOptions by allowed nodes|todo|
-|06b14b113|Move utility functions for parsing luxi answers off htools|todo|
-|891bfc5bf|Provide an empty CPUAvgload|todo|
-|1a9b49453|Export more functions from the MonD backend|todo|
-|5c1ed0c46|Add a get function for balancing parameters|todo|
-|c0ca97a88|Add --auto-balance options to gnt-cluster modify|todo|
-|0e8d39dcc|Make LUClusterSetParams honor maint_balance{,threshold}|todo|
-|daa7cd2d3|Add WConfD functions to set balance flag and threshold|todo|
-|7b0cf3462|Extend OpClusterSetParams to allow setting auto-balancing|todo|
-|6b4677d78|Extend maintenance configuration by balancing|todo|
-|946ba3e49|MaintD: Log the actual error at higher debug level|todo|
-|6187e194b|Move logAndBad to the general util module|todo|
-|2befc8d23|Fix doc string|todo|
-|f66a229be|fix typo|todo|
-|6c3995d51|Make maintd avoid no-op config changes|todo|
-|9e97280e9|Update hbal man page with avoid-disk-moves option|todo|
-|ca084577d|Add tests for avoid-disk-moves=*factor* option|todo|
-|da9ee63ed|Implement avoid-disk-moves=*FACTOR* option|todo|
-|095465c7d|Make QueryClusterInfo also return maint_round_delay|todo|
-|fed8ce908|Update the ganeti-maintd man page|todo|
-|aee68bb17|Make maintd wait for its jobs and also expose them|todo|
-|2bbd580d4|Add a utility function to try an RPC until it returns True|todo|
-|c119f0bd4|Add routines to manipulate the jobs list for maintd|todo|
-|517490d78|Add an RPC to get the list of current maintenance jobs|todo|
-|7cb24ae91|Get the round delay from the configuration|todo|
-|5c7b2e8d2|Add an RPC to provide the maintenance interval|todo|
-|3dfa8d411|Document --maintenance-interval in man page|todo|
-|56754fa46|Add --maintenance-interval to gnt-cluster modify|todo|
-|d22ddfbdf|Add an option --maintenance-interval|todo|
-|521e45a37|Make LUClusterSetParams honor maintd_round_delay|todo|
-|470c4c382|Extend OpClusterSetParams to allow setting maintd interval|todo|
-|d49749381|Add an RPC to WConfD to set the maintenance delay time|todo|
-|f19481c07|Add configuration for maintenance daemon|todo|
-|ec34a57f1|Add a constant for the default value to wait between rounds|todo|
-|a8fe98bc3|Factor out function to delay a thread in seconds|todo|
-|65c75276d|Add a utility to run an Rpc call in a new WConfD client|todo|
-|a803622f8|Wait for jobs using the WaitForJobChange call|todo|
-|33bca14f7|Generalize mkResultT to arbitrary showable failures|todo|
-|77134c1e2|Add design document considering migration speed accounting|todo|
-|fc6b1d442|Move harep operations into maintd's main loop|todo|
-|c5ac03546|Add a maintenance task for auto-repairs|todo|
-|2be184ece|Add maintd utility function to annotate all its opcodes|todo|
-|6b57c489c|Add a version of execJobsWaitOK that also returns the JobIds|todo|
-|1a123f2d7|Move pure parts of harep into a separate module|todo|
-|65ba498fd|Add man page for ganeti-maintd|todo|
-|b2398985a|Add a new deamon for maintenance|todo|
-|89a072b66|Abstract out a method to plainly return JSON|todo|
-|a93d53ac4|Move generic HTTP utility function so a separate module|todo|
-|661af3286|Prepare master for the 2.17 development cycle|todo|
+|c138dbe4c|kvm: Make use of the -D option (#45)|**todo**|
+|1e510ccd0|Force cache=none for KVM when aio=native (#43)|**todo**|
+|c405e4087|Expose allow-failover option to RAPI client|**todo**|
+|2cb216028|Implement predictive queue cluster parameter|**todo**|
+|ba7013826|Fix incorrect 'any' function call|**todo**|
+|2d4bf3302|FIX: Add missing LockDecls files to Makefile.am|**todo**|
+|77807d831|Quell remaining pylint 1.6.4 warnings after merge|**todo**|
+|e763a23a3|Improve the test data generation algorithms|**todo**|
+|abf7bf041|Implement starvation-prevention mechanism in queue|**todo**|
+|bc009d446|Add OS params removal in gnt-instance reinstall|**todo**|
+|63e38dacd|Support clear OS params in gnt-instance reinstall|**todo**|
+|3f9cfa10f|Test new options of gnt-instance modify in RAPI|**todo**|
+|f3c8bd01d|Add cmdlib tests for removing instance OS params|**todo**|
+|0c62224e2|Support OS params removal in gnt-instance modify|**todo**|
+|c8537a03b|Add clear OS params options in gnt-instance modify|**todo**|
+|8ff1ce9c4|First implementation of the predictive scheduler|**todo**|
+|53e869fe1|Fix RAPI auth bug introduced by f3b51166|**todo**|
+|3be44bf2a|Add design document for a predictive queue system|**todo**|
+|f52c6e130|1143: Add gnt-cluster modify --modify-ssh-setup option|**todo**|
+|d493d2b70|Fix hlint warnings introduced by 02914f7d|**todo**|
+|aa50df98a|New configuration option for the rbd user-id|**todo**|
+|f80d6ed11|Fix hlint warnings|**todo**|
+|dadafed67|Remove .buildbot/ & tmp files committed by accident|**todo**|
+|5320bb91c|Fix "make dist" by fixing a typo|**todo**|
+|3f6718b66|Test avoid-long-solutions, long-solution-threshold|**todo**|
+|6fb0f1c69|Add long-time solutions filtering|**todo**|
+|3ae9ab651|Add extraction network bandwidth data from tags|**todo**|
+|02914f7da|Add bandwidth tags extraction and parsing|**todo**|
+|abe6a51c7|Add bandwidth tags and bandwidth map to Node|**todo**|
+|069ceec29|Add long-solution-threshold, avoid-long-solutions|**todo**|
+|23c3d1da7|Proposal of a new data collector and cmdline opts|**todo**|
+|3a366d647|Introduce a non-strict flag for group verify disk|**todo**|
+|6ff042cd2|Reformat command arglists to make pep8 happy|**todo**|
+|fd55874e6|Improve missing job error handling in maintd|**todo**|
+|765063882|Prevent the watcher from submitting too many jobs|**todo**|
+|b7a0ddeb8|Update documentation for rbd:user-id|**todo**|
+|c77ec08ae|Update build_chroot GHC packages|**todo**|
+|e1db65e44|Fix hscan failing loading network field|**todo**|
+|4c59c4e02|Add missing PSQueue 1.1 to jessie-ghc78 chroot|**todo**|
+|beff5977e|Prevent watcher from holding lock on verify group|**todo**|
+|1361479bd|Fix running unittests without python-psutil|**todo**|
+|d63e53f09|Fix remaining pylint/check-local issues|**todo**|
+|a32eb3cd0|Ignore another bug in System.Time.diffClockTimes|**todo**|
+|c920d2e7a|Replace getNode with getNodeByUuid in certain cases|**todo**|
+|bd6c08d1c|Rework getInstDisks/getInstDisksFromObj|**todo**|
+|3615c42d9|Split getNode into *ByUuid and *ByPartialName|**todo**|
+|10fb150b4|Split getInstance into *ByUuid and *ByPartialName|**todo**|
+|4eae9ade7|Switch TagSet from type synonym to a newtype|**todo**|
+|3647e0d1e|Slightly improve the JSScheduler/prop_jobFiltering test|**todo**|
+|246188827|Fixup cabal dependencies relations|**todo**|
+|0f6723c21|Fix KVM pinning tests to not depend on the local machine|**todo**|
+|dd6cb985e|Don't use inexistent mock.assert_called_once()|**todo**|
+|db90ac691|Add profiling for precise, trusty, xenial, jessie|**todo**|
+|3aa4ee4a1|Build jessie-ghc710 cabal pkgs with profiling|**todo**|
+|8b2ec2f46|CPU pinning for KVM hypervisors|**todo**|
+|b49705d73|Extract networks filed in Luxi and Rapi backend|**todo**|
+|83bb0f380|Add missing utf8-strings for jessie-ghc78|**todo**|
+|af9223808|Make jessie-ghc78 use same cabal version as Debian pkgs|**todo**|
+|58019c727|Add xenial configuration to build_chroot|**todo**|
+|379416255|diagnose status collector: take name from confd|**todo**|
+|b6765d225|Add a confd client function for name of diagnose collector|**todo**|
+|48b782079|Fix RAPI basic authentication|**todo**|
+|eacfdba57|iallocator: only adjust memory usage for up instances|**todo**|
+|5c8afc41e|Bump version suffix for 2.17.0 beta1|**todo**|
+|06606287e|Update NEWS file for 2.17.0 beta1 release|**todo**|
+|c2005147d|Pin jessie-ghc78 QuickCheck to 2.7.6|**todo**|
+|62d86f41d|Update precise and trusty cabal dependencies|**todo**|
+|8d899383c|Update precise cabal dependencies|**todo**|
+|47783dd8e|Fix ghc 7.10 compilation error|**todo**|
+|49527c341|Update jessie-ghc78 cabal dependencies|**todo**|
+|6b31b4182|Update squeeze cabal dependencies|**todo**|
+|677a10a45|Update wheezy cabal dependencies|**todo**|
+|0091ac9ce|Install ca-certificates for jessie chroot builds|**todo**|
+|a463b0dda|Remove unused cabal-file-th from squeeze & jessie|**todo**|
+|3fa5d1844|Add APT_CACHE to specify package mirror for chroot build|**todo**|
+|cefe38226|Depend Arbitrary (Map k a) instance on QuickCheck version|**todo**|
+|141a83612|Update design doc of node security|**todo**|
+|ca32b72e4|Handle the new version format of DRBD 8.4.7-1|**todo**|
+|0ad529167|Fix window size in CPU collector|**todo**|
+|1076be170|Parse /proc/stat data as Integer|**todo**|
+|f3a361a8b|Add a parser definition to parse Integer|**todo**|
+|5f20c70c1|Drop from the correct side|**todo**|
+|4c69ddad4|Add note on how to run a single unit test method|**todo**|
+|81f24187a|Make ./autogen.sh; ./configure; make check work|**todo**|
+|49d36d16a|Update major/minor in cabal template|**todo**|
+|b34b5c279|Fix typo|**todo**|
+|1f8483b5d|Fix typo|**todo**|
+|7b6a259ea|Fix make commit-check when shelltest is missing|**todo**|
+|f06d9eaa1|Remove trailing space, fixing autogen.sh warning|**todo**|
+|3eae7f340|backend: Use uuid and not idx for bdev symlinks|**todo**|
+|0c77b5cf7|build_chroot: allow newer packages to be pulled in|**todo**|
+|0d960e734|Remove unnecessary KVM related warnings|**todo**|
+|97cc74f34|Rearrange line-break to satisfy lint|**todo**|
+|d109b3c2f|Unit test for backend.RenewCrypto|**todo**|
+|f33bb17ea|SSH testutils: GetKeyOfNode|**todo**|
+|9738a3f5f|Make backend.RenewCrypto more testable|**todo**|
+|08626d35c|SSH testutils: add key generation|**todo**|
+|3ea908718|Remove _ReplaceMasterKeyOnMaster|**todo**|
+|b0c796f44|SSH utility functions for key manipulation|**todo**|
+|846733f7f|RenewCrypto: do not consult public key file|**todo**|
+|2aa02fa5b|SSH testutils: function to return all node UUIDs|**todo**|
+|c12137414|Fix TestDetermineKeyBits|**todo**|
+|643c66be3|Increase supported range for zlib|**todo**|
+|10622da91|Provide alternative to decompressWithErrors in zlib 6.0|**todo**|
+|4c3c2ca2a|Increase version range of some Haskell dependencies|**todo**|
+|dad3eeb44|Add ExtStorage providers to basic RAPI response|**todo**|
+|96d863dcd|Add storage ids to basic RAPI GetInstance response|**todo**|
+|1e630655b|Remove gnt-cluster verify --dry-run flag|**todo**|
+|ee7e33583|Remove superfuous warnings about storage types|**todo**|
+|f9a442684|Fix memory/perf bug in gnt-cluster verify|**todo**|
+|c179f30fe|Add ``user`` predicate to Ganeti query language|**todo**|
+|2dc927332|Add an authenticated user name to an opcode's reason trail|**todo**|
+|349264c07|Add a new --pam-authentication option to RAPI daemon|**todo**|
+|bc3d82e5c|Implement a module performing PAM authentication|**todo**|
+|f3b51166d|Incapsulate RAPI authentication into a separate module|**todo**|
+|4ffff5cbf|Move RAPI users config parsing to a separate file|**todo**|
+|42ef13f39|Add design document for PAM RAPI support|**todo**|
+|f391ab1ff|Update build_chroot to only easy_install psutil if necessary|**todo**|
+|982e171c6|Inform users of timed out cancelations|**todo**|
+|a4220a69c|Fix helper function name and documentation|**todo**|
+|5029b47b3|Clean up after failed node-add-pre hooks|**todo**|
+|3394a8c00|Light-weight SSH key removal|**todo**|
+|d9ee31db4|Introduce HooksAbortCallBack|**todo**|
+|8e6b749a8|Add useful hints to hooks documentation|**todo**|
+|6aa951581|Fix happy version dependency for haskell-src-ext in precise|**todo**|
+|ef1443103|Introduce backoff to RetryByNumberOfTimes|**todo**|
+|8bc5b4e5e|Unit tests for RetryByNumberOfTimes|**todo**|
+|fc202fd36|Add build_chroot configuration for Ubuntu Trusty|**todo**|
+|4002e893e|Disable file-logging for tools on ext. nodes|**todo**|
+|bad294bd6|Update documentation of gnt-node {add,remove,modify}|**todo**|
+|19bd15670|Propagate --debug/verbose in gnt-node add/remove/modify|**todo**|
+|a856040ab|Catch IOError of SSH files when removing node|**todo**|
+|88ac338d8|Fix renew-crypto on one-node-cluster|**todo**|
+|d641d6db0|Update documentation of renew-crypto|**todo**|
+|7f0664f7f|Increase loglevel of renew-crypto after upgrades|**todo**|
+|08de2cd8d|Expose verbose/debug option to renew-crypto|**todo**|
+|5c370ec18|ssh_update: log data that is received|**todo**|
+|b57367747|Make all tools log with their name|**todo**|
+|e7d8701b8|Propagate verbose/debug option to ssh_update calls|**todo**|
+|af6009637|Make SetupToolsLogging use tools logfile|**todo**|
+|6ccf05c15|Increase minimal sizes of test online nodes|**todo**|
+|274ac10bf|Document failure reason in addSec_idempotent test|**todo**|
+|cdc923afa|Fix node root path in global hooks QA tests|**todo**|
+|3e6e3a078|Add unit tests for global hooks|**todo**|
+|8c4cbebba|Add QA tests for global hooks|**todo**|
+|4443febb5|Update design document for global hooks|**todo**|
+|d8584e948|Execute global POST hooks for disappeared job processes|**todo**|
+|b5ab92b94|Implement python process executing global POST hooks|**todo**|
+|b25a99fb8|Implement forkPostHooksProcess function|**todo**|
+|8fe4254b9|Divide forkJobProcess into several functions|**todo**|
+|21deeac5b|Make SafeLoadJobFromDisk a @staticmethod|**todo**|
+|b8d632744|Execute POST-phase global hooks in case of failure|**todo**|
+|9bfd035e9|Run global hooks in case of succesful opcode execution|**todo**|
+|34bf3db37|Add global hooks support to the HooksMaster|**todo**|
+|519d461c2|Always pass node uuids but not node names to hooksmaster|**todo**|
+|206e0bd96|QA: Add a comment explaining the need for a run check|**todo**|
+|4f876ae20|QA: Check if the instance is running after starting it|**todo**|
+|283392f5c|Improve sum statistics|**todo**|
+|af40fc626|Change standard deviation by balanced summing|**todo**|
+|0b8bda4bd|Add a balanced version of sum|**todo**|
+|1c0827dfb|Add a utility function to divide lists|**todo**|
+|1e9f49ba5|Make hspace support --state-of-record|**todo**|
+|b2f6c65a7|Honor the --state-of-record option in the luxi backend|**todo**|
+|3aa5c99bd|Add a new option --state-of-record|**todo**|
+|fa36daf4d|Remove -X from hspace man page|**todo**|
+|0a51da78b|Remove obvious debug message|**todo**|
+|fa6fd0f25|For snap, also honor the default IP family|**todo**|
+|3595ea1bc|Update NEWS file for 2.17|**todo**|
+|644bc5bb5|Fix NEWS for 2.17|**todo**|
+|fc6b2ca7b|Fix NEWS for 2.17|**todo**|
+|bae7a3ac9|Add doc/design-2.17.rst to the Makefile|**todo**|
+|de228caba|Update documentation versions for stable-2.17|**todo**|
+|92368cd8d|Update implemented designs for stable-2.17|**todo**|
+|8d36a1391|Only run maintd tests, if needed disk template available|**todo**|
+|09bd5abbb|Add RESTful access to individual OS parameters in Metad|**todo**|
+|6d397dca4|Add QA tests for the maintainance daemon|**todo**|
+|98fefd28f|Rewrite UploadData to honour both filename and mode|**todo**|
+|6e13b9b4c|Increase the weight of the memory balance|**todo**|
+|70c7d175a|Add a test for --mem-weight|**todo**|
+|95b575329|Make hbal support --mem-weight|**todo**|
+|6a2ae6ced|In MaintD take memory load into account|**todo**|
+|3e87d60e9|Export useInstanceRSSData|**todo**|
+|6cfe1ef09|Add an option to scale memory weight|**todo**|
+|e6d920e0f|Support scaling of the memory weight|**todo**|
+|4e60f7d68|Add a test for memory-based balancing|**todo**|
+|1e1690a96|Make hbal support --mond-kvm-rss|**todo**|
+|fc7460f48|Also support the kvm RSS collector at MonD backend|**todo**|
+|2781e4cdf|Add an new option --mond-kvm-rss|**todo**|
+|58d6ce364|Add tests for handling of dynamic utilisation|**todo**|
+|435caba4e|Make hbal support --idle-default|**todo**|
+|d28b2dfaa|Make Extloader honor optIdleDefault|**todo**|
+|9ecbdfd18|Add a new option for assuming idleness|**todo**|
+|6305f9b6b|Add design document for global hooks|**todo**|
+|7cd29e7c3|Add cluster configuration for 2.18 to Makefile.am|**todo**|
+|b869939a2|Prepare master branch for 2.18 devel cycle|**todo**|
+|3708af8a4|Fix Ganeti 2.17 sample configuration|**todo**|
+|e4447297b|Properly downgrade kvm-inst-rss config|**todo**|
+|775408a3e|Update Ganeti 2.17 sample configuration|**todo**|
+|fc0b2f805|Register the KVM RSS collector|**todo**|
+|195406ac5|Add data collector for kvm instances RSS|**todo**|
+|1ca1eae7c|Declare name for KVM instance RSS collector|**todo**|
+|043ff29f2|Add a utility function for the path to kvm's pid files|**todo**|
+|7e8d1590d|Add a test for redundancy level|**todo**|
+|1a3e7f346|Make hcheck report the redunancy level|**todo**|
+|997ecc188|Add a function estimating the redundancy of a group|**todo**|
+|25616ce26|Add a function to iterate Maybe-valued functions|**todo**|
+|3504c3f73|Add a design document describing N+M redundancy|**todo**|
+|553363a33|Fix inconsistency in python and haskell objects|**todo**|
+|c0a2c62b9|Add notSerializeDefault default field option|**todo**|
+|f23390ac9|Add a design document for MacVTap support|**todo**|
+|23e662d92|Update NEWS related to memory over-commitment|**todo**|
+|ebabb9274|Add htools tests for memory over-commitment|**todo**|
+|88efaf450|Account hv_state param in Rapi htools backend|**todo**|
+|6c1d5aae8|Account hv_state param in IAllocator htools backend|**todo**|
+|df5b1bd17|Allow memory over-commitment in cluster verify|**todo**|
+|6b34025f9|Add GetFilledHvStateParams to python config module|**todo**|
+|bdb508523|Update man pages related to memory over-commitment|**todo**|
+|f97134147|Account hv_state param in Luxi HTools backend|**todo**|
+|d2bfc5060|Implement hv_state parameter in haskell query|**todo**|
+|e78fb0d63|Implement hv and disk state parameters in objects|**todo**|
+|b27def79b|Update cfgupgrade test|**todo**|
+|86c36e795|Update pMem to deal correctly with memory over-commitment|**todo**|
+|a0c3a6e6a|Allow htools moves that leads to memory over-commitment|**todo**|
+|adedc6f89|Update cfgupgrade with memory-ratio ipolicy|**todo**|
+|b3f9958ab|Add new memory-ratio ipolicy|**todo**|
+|f03a7b23a|Eliminate literal constants mentioned twice for policies|**todo**|
+|735ca2724|Update design document for memory over-commitment|**todo**|
+|8f3d07002|Test if the ganeti daemons are running after adding nodes|**todo**|
+|4f3b03037|Also ship the hmac key with the inital data|**todo**|
+|cd58e9eb5|Add a function to extract the hmac key|**todo**|
+|c99ad7bd9|Add a constant for a new node-setup paramter|**todo**|
+|7aeb0c00d|Use monotoneFind to improve speed of doShrink|**todo**|
+|d20da0115|Add efficient find for monotone predicates|**todo**|
+|5534c90af|Do not search shrinking most pressing resource twice|**todo**|
+|ac245f22d|Introduce new failure mode: instance too small|**todo**|
+|7064c6147|Implement submitting live-repair jobs in maintd|**todo**|
+|7868ab150|Add a utility function to get command of an incident|**todo**|
+|5be6c0841|Add case for maintd in daemon_usergroup|**todo**|
+|fb1eeebd9|Create module Ganeti.Prelude and use it|**todo**|
+|d9766be99|Add a Functor instance of ResultT|**todo**|
+|80045dfcf|Reintroduce FromString, and replace Error with it|**todo**|
+|d61e580f5|Explicitly define NFData instance for ResultStatus|**todo**|
+|c631c89a5|Use explicit forall quantification for types|**todo**|
+|175723449|Add signatures for some ambiguous types|**todo**|
+|e230a3360|Remove trailing spaces in field names|**todo**|
+|1f6838fe4|Append a string when using newName on keywords|**todo**|
+|503470f25|Hide isSubsequenceOf when importing from Data.List|**todo**|
+|3aaf10bfa|Define MonadPlus instance definitions using Alternative|**todo**|
+|6c7eac026|Allow higher versions of json and lens|**todo**|
+|8f7bd300e|Add suffixes dyn_hi and dyn_o to cleanup list|**todo**|
+|8d75918fe|Add a design for memory over-commitment|**todo**|
+|bfa9d9929|Move maintd tag prefixes to constants|**todo**|
+|1dc999b94|After waiting for jobs, check for errors|**todo**|
+|dbd85e7e1|Implement marking incidents as failed|**todo**|
+|c8f597efd|Make doc string precise about file-like objects needed|**todo**|
+|e399d2066|Add a chroot for ghc 7.10|**todo**|
+|8b6e48a71|Implement clean up of incidents|**todo**|
+|78fdcb01b|Add subcommand repair-command to gnt-node|**todo**|
+|b9a33d1b5|Add LURepairCommand|**todo**|
+|33f86cc74|Add RPC repair_command|**todo**|
+|ccec9e53f|Add OpCode OpRepairCommand|**todo**|
+|bfa2c5f93|Fix typo|**todo**|
+|dacab25bb|Add debug script for SSL certificates|**todo**|
+|7199054ff|Improve computeOptimalCV function|**todo**|
+|dff9bc068|Clean up unneeded re-exports|**todo**|
+|f3e15844b|Generalize computeOptimalCV function using TH|**todo**|
+|b0c8a1a7a|Reduce MetricsComponents.hs size|**todo**|
+|9d55b356d|Handle pending repair tasks in maintd|**todo**|
+|3c06bac26|Add a utility function to force Failover|**todo**|
+|53f56c954|Anticipate Down from Data.Ord|**todo**|
+|34edaa8f5|Generate lenses for Incident|**todo**|
+|a8ccaaddc|Add maxBy|**todo**|
+|f3bb5bc4f|Fix typo in RepairAction JSON serialization|**todo**|
+|6618e6321|Add a command to unconditionally forget repair events|**todo**|
+|7744794f7|Collect diagnose data from MonDs|**todo**|
+|19544ac90|Expose the current list of incidents|**todo**|
+|a9df7aed7|Also keep the list of incidents in memory|**todo**|
+|759d3b59b|Extend MaintenanceData by incidents|**todo**|
+|9b91593f7|Also for incidents, call their UUID "uuid"|**todo**|
+|bb3c15627|Add reporting for the diagnose data collector|**todo**|
+|82fbce02b|Update Upgrade/Downgrade flows for diagnose dc config fields|**todo**|
+|f60a0afd3|Add constants for the new diagnose data collector|**todo**|
+|af862190c|Set node-diagnose conf field when option is passed|**todo**|
+|962a26862|Add conf set/get methods for node-diagnose binary|**todo**|
+|8219f7cb4|Use cluster config to store node-diagnose binary|**todo**|
+|4160dde4a|Use gnt-cluster modify to set node-diagnose binary|**todo**|
+|1a691f4cf|Add an OpCode field for the node-diagnose binary|**todo**|
+|8ce83429e|Add CLI option to specify node-diagnose binary|**todo**|
+|14ac7fed2|Cluster metrics refactoring|**todo**|
+|8d3cd266d|Use zlib with version 0.5.4.2 in precise chroot|**todo**|
+|2d84743ba|Register correct jobs for harep task in maintd|**todo**|
+|1551297c1|Make the watcher also ensure maintd on the master node|**todo**|
+|b730c2080|Relax test to only test for specified properties|**todo**|
+|88713d8ed|tieredAlloc: Shrink for effect|**todo**|
+|9f1ced3a7|tieredAlloc: in case of FailN1, shrink memory|**todo**|
+|7f5ecb3f9|Instead of sorting and reversing, sort by inverse order|**todo**|
+|475cb6822|Fix Arbitrary MaintenanceData|**todo**|
+|40a2b0d91|Use modifyWithLens_ to simplify modifications|**todo**|
+|79510fb4b|Add version of atomicModifyWithLens discarding the result|**todo**|
+|bcc5103c0|Expose the list of recently evacuated instances|**todo**|
+|b36f92c91|Keep track of Xen instances moved out of offline nodes|**todo**|
+|abc14c0f8|Also keep the list of recently evacuated instance in memory|**todo**|
+|d8c00f757|Extend maintenance configuration by evacuated instances|**todo**|
+|5973a09cc|Make the Xen CPU collector keep old data longer|**todo**|
+|04c82b979|Speed up balancing by accepting pre-migration loads|**todo**|
+|0e5a9c1f3|Factor out the common code for simple changes|**todo**|
+|8f63dc65e|Document the --auto-balance-{cluster, threshold} options|**todo**|
+|cf07f718b|Add auto-balancing to the maintenance daemon|**todo**|
+|5fe55a5a3|Make tryBalance honor algAllowedNodes|**todo**|
+|7da3616d6|Extend AlgorithmOptions by allowed nodes|**todo**|
+|06b14b113|Move utility functions for parsing luxi answers off htools|**todo**|
+|891bfc5bf|Provide an empty CPUAvgload|**todo**|
+|1a9b49453|Export more functions from the MonD backend|**todo**|
+|5c1ed0c46|Add a get function for balancing parameters|**todo**|
+|c0ca97a88|Add --auto-balance options to gnt-cluster modify|**todo**|
+|0e8d39dcc|Make LUClusterSetParams honor maint_balance{,threshold}|**todo**|
+|daa7cd2d3|Add WConfD functions to set balance flag and threshold|**todo**|
+|7b0cf3462|Extend OpClusterSetParams to allow setting auto-balancing|**todo**|
+|6b4677d78|Extend maintenance configuration by balancing|**todo**|
+|946ba3e49|MaintD: Log the actual error at higher debug level|**todo**|
+|6187e194b|Move logAndBad to the general util module|**todo**|
+|2befc8d23|Fix doc string|**todo**|
+|f66a229be|fix typo|**todo**|
+|6c3995d51|Make maintd avoid no-op config changes|**todo**|
+|9e97280e9|Update hbal man page with avoid-disk-moves option|**todo**|
+|ca084577d|Add tests for avoid-disk-moves=*factor* option|**todo**|
+|da9ee63ed|Implement avoid-disk-moves=*FACTOR* option|**todo**|
+|095465c7d|Make QueryClusterInfo also return maint_round_delay|**todo**|
+|fed8ce908|Update the ganeti-maintd man page|**todo**|
+|aee68bb17|Make maintd wait for its jobs and also expose them|**todo**|
+|2bbd580d4|Add a utility function to try an RPC until it returns True|**todo**|
+|c119f0bd4|Add routines to manipulate the jobs list for maintd|**todo**|
+|517490d78|Add an RPC to get the list of current maintenance jobs|**todo**|
+|7cb24ae91|Get the round delay from the configuration|**todo**|
+|5c7b2e8d2|Add an RPC to provide the maintenance interval|**todo**|
+|3dfa8d411|Document --maintenance-interval in man page|**todo**|
+|56754fa46|Add --maintenance-interval to gnt-cluster modify|**todo**|
+|d22ddfbdf|Add an option --maintenance-interval|**todo**|
+|521e45a37|Make LUClusterSetParams honor maintd_round_delay|**todo**|
+|470c4c382|Extend OpClusterSetParams to allow setting maintd interval|**todo**|
+|d49749381|Add an RPC to WConfD to set the maintenance delay time|**todo**|
+|f19481c07|Add configuration for maintenance daemon|**todo**|
+|ec34a57f1|Add a constant for the default value to wait between rounds|**todo**|
+|a8fe98bc3|Factor out function to delay a thread in seconds|**todo**|
+|65c75276d|Add a utility to run an Rpc call in a new WConfD client|**todo**|
+|a803622f8|Wait for jobs using the WaitForJobChange call|**todo**|
+|33bca14f7|Generalize mkResultT to arbitrary showable failures|**todo**|
+|77134c1e2|Add design document considering migration speed accounting|**todo**|
+|fc6b1d442|Move harep operations into maintd's main loop|**todo**|
+|c5ac03546|Add a maintenance task for auto-repairs|**todo**|
+|2be184ece|Add maintd utility function to annotate all its opcodes|**todo**|
+|6b57c489c|Add a version of execJobsWaitOK that also returns the JobIds|**todo**|
+|1a123f2d7|Move pure parts of harep into a separate module|**todo**|
+|65ba498fd|Add man page for ganeti-maintd|**todo**|
+|b2398985a|Add a new deamon for maintenance|**todo**|
+|89a072b66|Abstract out a method to plainly return JSON|**todo**|
+|a93d53ac4|Move generic HTTP utility function so a separate module|**todo**|
+|661af3286|Prepare master for the 2.17 development cycle|**todo**|
 
 And that's all.
