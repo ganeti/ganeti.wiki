@@ -93,8 +93,8 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |b6765d225|Add a confd client function for name of diagnose collector|**todo**|
 |48b782079|Fix RAPI basic authentication|**todo**|
 |eacfdba57|iallocator: only adjust memory usage for up instances|**todo**|
-|5c8afc41e|Bump version suffix for 2.17.0 beta1|**todo**|
-|06606287e|Update NEWS file for 2.17.0 beta1 release|**todo**|
+|5c8afc41e|Bump version suffix for 2.17.0 beta1|skip no need|
+|06606287e|Update NEWS file for 2.17.0 beta1 release|skip no need|
 |c2005147d|Pin jessie-ghc78 QuickCheck to 2.7.6|**todo**|
 |62d86f41d|Update precise and trusty cabal dependencies|**todo**|
 |8d899383c|Update precise cabal dependencies|**todo**|
@@ -198,9 +198,9 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |0a51da78b|Remove obvious debug message|**todo**|
 |fa6fd0f25|For snap, also honor the default IP family|**todo**|
 |3595ea1bc|Update NEWS file for 2.17|**todo**|
-|644bc5bb5|Fix NEWS for 2.17|**todo**|
-|fc6b2ca7b|Fix NEWS for 2.17|**todo**|
-|bae7a3ac9|Add doc/design-2.17.rst to the Makefile|**todo**|
+|644bc5bb5|Fix NEWS for 2.17|skip no-need|
+|fc6b2ca7b|Fix NEWS for 2.17|skip no-need|
+|bae7a3ac9|Add doc/design-2.17.rst to the Makefile|skip no-need|
 |de228caba|Update documentation versions for stable-2.17|**todo**|
 |92368cd8d|Update implemented designs for stable-2.17|**todo**|
 |8d36a1391|Only run maintd tests, if needed disk template available|**todo**|
