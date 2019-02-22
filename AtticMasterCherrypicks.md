@@ -194,7 +194,7 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |1e9f49ba5|Make hspace support --state-of-record|**todo**|
 |b2f6c65a7|Honor the --state-of-record option in the luxi backend|**todo**|
 |3aa5c99bd|Add a new option --state-of-record|**todo**|
-|fa36daf4d|Remove -X from hspace man page|**todo**|
+|fa36daf4d|Remove -X from hspace man page|already present?!|
 |0a51da78b|Remove obvious debug message|**todo**|
 |fa6fd0f25|For snap, also honor the default IP family|**todo**|
 |3595ea1bc|Update NEWS file for 2.17|**todo**|
