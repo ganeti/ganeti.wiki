@@ -12,6 +12,7 @@ Welcome to the Ganeti wiki!
   * [[Ganeti QA]]
   * [[Vcluster]]
   * [[AtticMasterCherrypicks]]
+  * [[Issue PR triage]]
 
 # Security
   * [[Ganeti and SSL]]
