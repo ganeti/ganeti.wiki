@@ -8,7 +8,6 @@
   * [[Developer guidelines for contributing to Ganeti]]
   * [[Ganeti in Vagrant]]
   * [[Ganeti in VirtualBox]]
-  * [[BuildBot]]
   * [[Ganeti QA]]
   * [[Vcluster]]
   * [[AtticMasterCherrypicks]]
