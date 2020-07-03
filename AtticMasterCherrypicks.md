@@ -258,9 +258,9 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |f03a7b23a|Eliminate literal constants mentioned twice for policies|**todo**|
 |735ca2724|Update design document for memory over-commitment|**todo**|
 |8f3d07002|Test if the ganeti daemons are running after adding nodes|**todo**|
-|4f3b03037|Also ship the hmac key with the inital data|**todo**|
-|cd58e9eb5|Add a function to extract the hmac key|**todo**|
-|c99ad7bd9|Add a constant for a new node-setup paramter|**todo**|
+|4f3b03037|Also ship the hmac key with the inital data|done master|
+|cd58e9eb5|Add a function to extract the hmac key|done master|
+|c99ad7bd9|Add a constant for a new node-setup paramter|done master|
 |7aeb0c00d|Use monotoneFind to improve speed of doShrink|**todo**|
 |d20da0115|Add efficient find for monotone predicates|**todo**|
 |5534c90af|Do not search shrinking most pressing resource twice|**todo**|
