@@ -6,6 +6,10 @@ See the [design doc](https://github.com/ganeti/ganeti/blob/master/doc/design-vir
 
 This wiki page just summarizes the steps that are necessary to set up a vcluster (for example to run a QA) on your own machine.
 
+## vCluster docker image
+
+You can find a repository with a community-provided vCluster Docker container [here](https://github.com/sipgate/ganeti-docker)-
+
 ## Cleaning up previous vclusters
 
 Clean up the remains of previous vclusters:
