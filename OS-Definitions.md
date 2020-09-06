@@ -20,7 +20,7 @@ learn more about the OS interface see the following links:
 
 This is the official sample OS definition provided by the Ganeti team.
 
-Definition's link: http://git.ganeti.org/?p=instance-debootstrap.git;a=summary
+Definition's link: https://github.com/ganeti/instance-debootstrap
 
 ## ganeti-instance-image
 
@@ -32,7 +32,7 @@ definition is to allow fast and flexible installation of instances without the
 need for external tools such as debootstrap. It was originally based on
 ganeti-instance-debootstrap.
 
-Definition's link: https://code.osuosl.org/projects/ganeti-image
+Definition's link: https://github.com/osuosl/ganeti-instance-image
 
 ## ganeti-os-defs
 
@@ -43,7 +43,7 @@ XEN) virtualized Windows and Linux machines:
   * linux-image -> definition to handle fully virtualized Linux systems.
   * raw-image -> definition to handle fully virtualized machines (such as Windows).
 
-Definition's link: http://sourceforge.net/p/ganeti-os-defs/home/Home/
+Definition's link: https://sourceforge.net/projects/ganeti-os-defs/
 
 ## snf-image
 
@@ -66,6 +66,6 @@ the following guest OSes:
   * **BSD:** FreeBSD, NetBSD, OpenBSD
 
 snf-image also supports all images created with the
-[snf-image-creator](http://www.synnefo.org/docs/snf-image-creator/latest/) tool.
+[snf-image-creator](http://www.synnefo.org/docs/snf-image-creator/latest/) tool ([Github Repository](https://github.com/grnet/snf-image-creator)).
 
-Definition's link: http://www.synnefo.org/docs/snf-image/latest/
+Definition's link: http://www.synnefo.org/docs/snf-image/latest/ ([Github Repository](https://github.com/grnet/snf-image))
