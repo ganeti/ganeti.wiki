@@ -25,7 +25,6 @@
 | [#1210 Mark Ganeti-handled SSH keys as such](https://github.com/ganeti/ganeti/issues/1210) | nice, simple: .ssh/authorized_keys by using key comment | |
 | [#950 gnt-instance migrate endless copying memory](https://github.com/ganeti/ganeti/issues/950) | post-copy migration is still in the attic branch, but might be really useful | |
 | [#915 Reduce LVM space taken by export snapshot](https://github.com/ganeti/ganeti/issues/915) | discussed by gnt-backup users on ML | |
-| [#822 Don't override disk_cache settings for RBD disks](https://github.com/ganeti/ganeti/issues/822) | seems valid | RBD needs some love |
 | [#783 PATCH - gnt-instance shrink](https://github.com/ganeti/ganeti/issues/783) | shrinking may be disastrous, but no way to shrink is a one-way | | 
 | [#758 gnt-instance console does hang if another console is running](https://github.com/ganeti/ganeti/issues/758) | very simple solution: use locking (i.e. with FLOCK(1) in shell scripts); more sophisticated: attach something like SCREEN(1) permanently to every console and then just connect/disconnect from screen (advantage: see console history in scroll back buffer; attach multiple gnt-instance consoles sharing a single screen session) | |
 | [#700 error removing disk of running instance and missing confirmation dialog](https://github.com/ganeti/ganeti/issues/700) | this seems still valid; if instance is running something like hot-plug should be used | |
