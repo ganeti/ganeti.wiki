@@ -24,7 +24,6 @@ Welcome to the Ganeti wiki!
 
 # Misc
   * [[Publications]]
-  * [[Ganeti Integration in Linux Distributions]]
 
 # Tips
   * [[DRBD Device Monitoring]]
