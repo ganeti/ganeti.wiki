@@ -8,7 +8,7 @@ This wiki page just summarizes the steps that are necessary to set up a vcluster
 
 ## vCluster docker image
 
-You can find a repository with a community-provided vCluster Docker container [here](https://github.com/sipgate/ganeti-docker)-
+You can find a repository with a community-provided vCluster Docker container [here](https://github.com/sipgate/ganeti-docker).
 
 ## Cleaning up previous vclusters
 
