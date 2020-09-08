@@ -5,7 +5,6 @@
 | Issue/PR | comment | suggestion |
 |---|---|---|
 | [#1373 FIX: correctly return 400 bad request on request parse error.](https://github.com/ganeti/ganeti/pull/1373) | very small change; dunno if vailid | |
-| [#1371 Add support for pass *_ARGS to programs under systemd](https://github.com/ganeti/ganeti/pull/1371) | PR from centos package maintainer, who uses native systemd. Recently on ML user struggling with passing --no-voting --yes-do-it to wconfd/luxid in a two node cluster. unfortunately native systemd is not used anywhere else | accept for Release 3.0 because it touches only systemd code |
 | [#1256 Feature kvm ifdown script](https://github.com/ganeti/ganeti/pull/1256) | Sascha's use case: implement anti spoofing rules (MAC, IP, ARP) per instance tap (via ebtables). rule creation via custom ifup (implemented), rule deletion via custom ifdown (not implemented yet). workaround: use a hook (problem: tap interface not in hook env); probably can solve other issues with openvswitch?|  |
 | [#1274 Feature/limit disk io](https://github.com/ganeti/ganeti/pull/1274) | Ansgars patch; Sascha would prefer limit per instance not per instance disk. Sascha has used cgroups as an alternative |  |
 | [#1386 KVM nodes: configurable node memory reservation](https://github.com/ganeti/ganeti/issues/1386) | this would enable htools QA (if there is any) with nodes <=4GB RAM. | |
