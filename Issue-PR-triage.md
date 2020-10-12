@@ -17,7 +17,6 @@
 | [#1252 Cannot override --prealloc-wipe-disks at instance level (per disk template?)](https://github.com/ganeti/ganeti/issues/1252) | also setting per disk template makes sense: Sascha's use-case is no preallocation, but wipe with DRBD and not with rbd/sharedfile | |
 | [#1250 UNIX socket address max length is 108 chars; ganeti should validate input](https://github.com/ganeti/ganeti/issues/1250) | Iustin and Apollon already agreed on a simple solution; sounds simple to implement? | |
 | [#1242 master-failover does not check serial_no of config.data](https://github.com/ganeti/ganeti/issues/1242) | sounds important not to vote for master only, but also agree on most recent serial number | |
-| [#1231 Live migration fails with permission error on /var/run/ganeti/kvm-hypervisor](https://github.com/ganeti/ganeti/issues/1231) | I think this is not fixed and happens every time on dist-upgrade (qemu version upgrade). Relay annoying. | |
 | [#1210 Mark Ganeti-handled SSH keys as such](https://github.com/ganeti/ganeti/issues/1210) | nice, simple: .ssh/authorized_keys by using key comment | |
 | [#950 gnt-instance migrate endless copying memory](https://github.com/ganeti/ganeti/issues/950) | post-copy migration is still in the attic branch, but might be really useful | |
 | [#915 Reduce LVM space taken by export snapshot](https://github.com/ganeti/ganeti/issues/915) | discussed by gnt-backup users on ML | |
