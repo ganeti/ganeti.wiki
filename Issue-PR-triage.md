@@ -18,7 +18,6 @@
 | [#1250 UNIX socket address max length is 108 chars; ganeti should validate input](https://github.com/ganeti/ganeti/issues/1250) | Iustin and Apollon already agreed on a simple solution; sounds simple to implement? | |
 | [#1242 master-failover does not check serial_no of config.data](https://github.com/ganeti/ganeti/issues/1242) | sounds important not to vote for master only, but also agree on most recent serial number | |
 | [#1210 Mark Ganeti-handled SSH keys as such](https://github.com/ganeti/ganeti/issues/1210) | nice, simple: .ssh/authorized_keys by using key comment | |
-| [#950 gnt-instance migrate endless copying memory](https://github.com/ganeti/ganeti/issues/950) | post-copy migration is still in the attic branch, but might be really useful | |
 | [#915 Reduce LVM space taken by export snapshot](https://github.com/ganeti/ganeti/issues/915) | discussed by gnt-backup users on ML | |
 | [#783 PATCH - gnt-instance shrink](https://github.com/ganeti/ganeti/issues/783) | shrinking may be disastrous, but no way to shrink is a one-way | | 
 | [#758 gnt-instance console does hang if another console is running](https://github.com/ganeti/ganeti/issues/758) | very simple solution: use locking (i.e. with FLOCK(1) in shell scripts); more sophisticated: attach something like SCREEN(1) permanently to every console and then just connect/disconnect from screen (advantage: see console history in scroll back buffer; attach multiple gnt-instance consoles sharing a single screen session) | |
@@ -28,5 +27,5 @@
 | [#505 Use DRBD 8.4's support for changing network options on the fly](https://github.com/ganeti/ganeti/issues/505) | can this improve disconnect/connect cycles while transitioning from/to primary/primary for life migration? | |
 | [#432 Rename instance without shutdown](https://github.com/ganeti/ganeti/issues/432) | probably easy, but not for file/sharedfile (disk directory contains instance name; possible solution: use instance uuid and symlink the name for the admin user) | |
 [#298 Feature request - Add DRBD parameters to allow online verification](https://github.com/ganeti/ganeti/issues/298) | AFAIK can be done via custom DRBD parameters
-[#28 online disk grow/resizing with qemu/KVM](https://github.com/ganeti/ganeti/issues/298) | Sascha uses this in a hook for years, probably easy task? | |
+[#28 online disk grow/resizing with qemu/KVM](https://github.com/ganeti/ganeti/issues/28) | Sascha uses this in a hook for years, probably easy task? | |
 [#1317 Add support for RBD snapshots in gnt-backup](https://github.com/ganeti/ganeti/issues/1317) | rbd supports grouping images, so that they can be consistently snapshotted | RBD needs some love |
