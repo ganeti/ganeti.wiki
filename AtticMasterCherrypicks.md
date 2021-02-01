@@ -25,9 +25,9 @@ All commits are initially marked as _todo_. After review, either mark _skip_, or
 |43ba922d7|Typos in gnt-instance man page (#1279)|done stable-2.16|
 |89d31d203|Fix #1260 ganeti-cleaner accepts REMOVE_AFTER as env var (#1267)|**todo**|
 |98f4b99dd|Fix --verify-ssh-clutter - fixes #1255 (#1264)|**todo**|
-|1aecc0c27|Move postcopy migration logic to cmdlib (#1263)|**todo**|
+|1aecc0c27|Move postcopy migration logic to cmdlib (#1263)|done stable-3.0|
 |ea0ef6bd5|netutils: use correct syntax of iproute2 when getting ip address (#26)|done stable-2.16|
-|041ed56d9|Implement basic automatic KVM postcopy migration (#1262)|**todo**|
+|041ed56d9|Implement basic automatic KVM postcopy migration (#1262)|done stable-3.0|
 |5fbc45c6e|Disable CPU pinning on migration with cpu_mask=all (#1261)|done stable-2.16|
 |e31b88fbd|Allow IPv6 for vnc_bind_address (#1257)|done stable-2.16|
 |c138dbe4c|kvm: Make use of the -D option (#45)|done stable-2.16|
