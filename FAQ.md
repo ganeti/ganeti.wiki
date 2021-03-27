@@ -177,6 +177,7 @@ Large and notable Ganeti deployments include:
 |[grnet.gr](https://www.grnet.gr) | Greek Research & Technology Network| 10 clusters, >6000 VMs|
 |[osuosl.org](http://osuosl.org) | Oregon State University Open Source Lab | 10 clusters, ~120 VMs|
 |[skroutz.gr](http://www.skroutz.gr) | Price comparison engine | 20 nodes, >100 VMs, 3 locations|
+|[torproject.org](https://torproject.org/) | Software project | 2 clusters, ~10 nodes, ~80 VMs |
 
 ## Is automation of the Ganeti deployment process available?
 
