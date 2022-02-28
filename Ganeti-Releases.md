@@ -47,11 +47,9 @@ You can test your changes locally:
 LC_ALL=C make check-local
 ```
 
-Once the PR has been merged, proceed with the next steps.
-
 # Prepare / Test the release locally
 
-Create a tag locally, e.g.
+Create a tag locally on the branch containing the changes from the previous steps, e.g.
 ```shell
 git tag v3.0.2
 ```
@@ -80,7 +78,7 @@ If the Pull Request has been merged to the `stable-X.Y` branch, you can create t
 ```shell
 git tag -d v3.0.2
 git tag -s v3.0.2  || git tag -u <keyid> v3.0.2    # -u might be required if GnuPG chooses the wrong key
-git push
+git push --tags
 ```
 
 Now navigate to the [New Releases Page](https://github.com/ganeti/ganeti/releases/new), select the correct tag/branch and create the release draft. Upload the release tar.gz you have created locally in the previous step.
