@@ -6,6 +6,7 @@ Welcome to the Ganeti wiki!
 
 # Development
   * [[Developer guidelines for contributing to Ganeti]]
+  * [[Local Development]]
   * [[Ganeti in Vagrant]]
   * [[Ganeti in VirtualBox]]
   * [[Ganeti QA]]
