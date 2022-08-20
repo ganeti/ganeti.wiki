@@ -6,8 +6,7 @@
 
 * Development
   * [[Developer guidelines for contributing to Ganeti]]
-  * [[Ganeti in Vagrant]]
-  * [[Ganeti in VirtualBox]]
+  * [[Local Development]]
   * [[Ganeti QA]]
   * [[Vcluster]]
   * [[AtticMasterCherrypicks]]
