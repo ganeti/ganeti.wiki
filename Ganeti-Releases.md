@@ -2,13 +2,17 @@ This page attempts to document the current release process of Ganeti
 
 # Prepare a Pull Request with release information
 
-## Major Release
+## Major/Minor Release
 
-TBD
+The current development model makes no difference between major and minor version. The release process for them is the same as for a patch release, expect:
 
-## Minor Release
-
-TBD
+* work on the `master` branch
+* when done, create a new `stable-x.y` branch locally and remote
+```
+git checkout -b stable-x.y master
+git push --set-upstream <yout-upstream-remote> stable-x.y
+```
+* update the [docs](https://github.com/ganeti/docs) for the new release
 
 ## Patch Release
 
@@ -69,7 +73,11 @@ Please quickly verify if the contents of the .tar.gz look correctly:
 tar tvf /tmp/gntrelease.mUbkTOnOLg/dist/ganeti-3.0.2.tar.gz
 ```
 
-If everything checks out, proceed to the next step.
+If everything checks out, sign the .tar.gz using gpg and then proceed to the next step.
+```
+gpg --armor --detach-sign ganeti-x.y.z.tar.gz
+gpg --verify ganeti-x.y.z.tar.gz.asc
+```
 
 # Prepare the actual release
 
@@ -77,11 +85,11 @@ If the Pull Request has been merged to the `stable-X.Y` branch, you can create t
 
 ```shell
 git tag -d v3.0.2
-git tag -s v3.0.2  || git tag -u <keyid> v3.0.2    # -u might be required if GnuPG chooses the wrong key
+git tag -s -m 'Tag x.y.z release' v3.0.2 || git tag -u <keyid> -m 'Tag x.y.z release' v3.0.2    # -u might be required if GnuPG chooses the wrong key
 git push --tags
 ```
 
-Now navigate to the [New Releases Page](https://github.com/ganeti/ganeti/releases/new), select the correct tag/branch and create the release draft. Upload the release tar.gz you have created locally in the previous step.
+Now navigate to the [New Releases Page](https://github.com/ganeti/ganeti/releases/new), select the correct tag/branch and create the release draft. Upload the release tar.gz and its signature you have created locally in the previous step.
 
 Once everything looks fine, you can publish the release draft. Congratulations on your successful Ganeti release!
 
