@@ -39,6 +39,6 @@ To run a 2.12+ cluster with the SSL setup of a pre-2.12 cluster (without client 
 
   1. Pause the Ganeti watcher for a while so that it will not restart Ganeti daemons.
   2. Shutdown the Ganeti daemons on all nodes (e.g. `/etc/init.d/ganeti stop`).
-  3. Remove (or move away) the two files `/var/lib/ganeti/client.pem` and `/var/lib/ganeti/ssconf_master_candidate_certs` on all nodes. It is important that this is done consistently across the cluster.
+  3. Remove (or move away) the two files `/var/lib/ganeti/client.pem` and `/var/lib/ganeti/ssconf_master_candidates_certs` on all nodes. It is important that this is done consistently across the cluster.
   4. Restart all Ganeti daemons on all nodes again (e.g. `/etc/init.d/ganeti start`)
   5. Run `gnt-cluster verify` to make sure everything is fine again. You will get a nagging message that you should run `gnt-cluster renew-crypto --new-node-certificates`. You need to ignore this as long as you want to run the cluster in pre-2.12 state.
