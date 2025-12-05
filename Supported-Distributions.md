@@ -1,4 +1,4 @@
-# Ganet-3.1
+# Ganeti-3.1
 | **Distro** | **Python** | **GHC** | **Qemu** |
 | ---------- | ---------- | ------- | -------- |
 | **Debian 14 (Forky)** | TBA | TBA | TBA |
