@@ -1,5 +1,8 @@
 Welcome to the Ganeti wiki!
 
+# Supported Distributions
+  * [[Supported Distributions]]
+
 # Plugins
   * [[External Storage Providers]]
   * [[OS Definitions]]
