@@ -1,3 +1,6 @@
+# Ganeti-3.2
+TBA
+
 # Ganeti-3.1
 | **Distro** | **Python** | **GHC** | **Qemu** |
 | ---------- | ---------- | ------- | -------- |
@@ -15,3 +18,6 @@
 | | | | |
 | lowest version🟡 | 3.6 | 8.8 | 6.2 |
 | highest version🟢 | 3.13 | 9.8 | 10.0 |
+
+# Ganeti-3.0
+# Ganeti-2.16
