@@ -13,7 +13,7 @@ TBA
 | **Ubuntu 20.04 (Focal)** | 3.8 | 8.8-is-8.6🟡 | 4.2🟡 |
 | **openSUSE Leap 15.6** | 3.6🟡 | 8.10 | 8.2 |
 | **openSUSE Leap 16.0** | 3.13🟢 | 9.8🟢 | 10.0🟢 |
-| **RHEL/AlmaLinux/Rocky 8** | 3.6🟡 | ? | 6.2🟡 |
+| **RHEL/AlmaLinux/Rocky 8** | 3.6🟡 | ? | 6.2 |
 | **RHEL/AlmaLinux/Rocky 9** | 3.9 | ? | 9.1 |
 | **RHEL/AlmaLinux/Rocky10** | 3.12 | ? | 10.0🟢 |
 | | | | |
