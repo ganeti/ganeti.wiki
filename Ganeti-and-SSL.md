@@ -1,3 +1,21 @@
+# expired certificates
+
+`gnt-cluster renew-crypto` almost only uses SSH to create new noded certificates. The only exception is, that at beginning it talks to the masters node
+luxid/wconfd.
+
+Therefore force them to start at the master node by setting in `/etc/default/ganeti`:
+
+```
+WCONFD_ARGS="--no-voting --yes-do-it"
+LUXID_ARGS="--no-voting --yes-do-it"
+```
+
+After this, restart ganeti service on master only:
+
+`systemctl restart ganeti.service`
+
+Now run `gnt-cluster renew-crypto --new-cluster-certificate --new-node-certificates`. If successful remove the config `--no-voting --yes-do-it` and restart again on master.
+
 # Ganeti and SSL
 
 From 2.11 onwards, Ganeti has a new way of handling SSL certificiates. The details of this can be read in the design doc [Ganeti Node Security](http://git.ganeti.org/?p=ganeti.git;a=blob;f=doc/design-node-security.rst;h=05d28b001ae1407850c837d833a34510d2d57623;hb=HEAD).
